@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Stella | Stella Preissler</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet"/>
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    :root{--navy:#1B2A4A;--gold:#C9A84C;--cream:#FAF7F2;--light-gold:#F5EDD6;--grey:#6B7280;--white:#ffffff}
+    body{font-family:'Lato',sans-serif;color:var(--navy);background:var(--white)}
+    nav{position:fixed;top:0;width:100%;z-index:100;background:rgba(27,42,74,0.97);backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:space-between;padding:0 40px;height:64px}
+    .nav-logo{font-family:'Playfair Display',serif;color:var(--gold);font-size:1.25rem;letter-spacing:1px;text-decoration:none}
+    .nav-links{display:flex;gap:32px;list-style:none}
+    .nav-links a{color:var(--white);text-decoration:none;font-size:0.85rem;letter-spacing:1.5px;text-transform:uppercase;font-weight:700;transition:color .2s}
+    .nav-links a:hover{color:var(--gold)}
+    .page-hero{background:var(--navy);padding:120px 40px 60px;text-align:center}
+    .page-hero-label{font-size:0.72rem;letter-spacing:3px;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:12px}
+    .page-hero-title{font-family:'Playfair Display',serif;font-size:clamp(2rem,4vw,3rem);color:var(--white);margin-bottom:16px}
+    .gold-line{width:50px;height:2px;background:var(--gold);margin:0 auto}
+    section{padding:80px 40px}
+    .section-inner{max-width:1000px;margin:0 auto}
+    .about-intro{display:grid;grid-template-columns:1fr 1.6fr;gap:60px;align-items:start;margin-bottom:70px}
+    .about-img{width:100%;border-radius:4px;border:3px solid var(--gold);box-shadow:0 12px 40px rgba(0,0,0,0.12);object-fit:cover}
+    .about-text p{font-size:1.05rem;line-height:1.85;color:#374151;margin-bottom:18px}
+    .section-label{font-size:0.72rem;letter-spacing:3px;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:10px}
+    .section-title{font-family:'Playfair Display',serif;font-size:clamp(1.6rem,3vw,2.2rem);color:var(--navy);margin-bottom:14px}
+    .gold-line-left{width:50px;height:2px;background:var(--gold);margin-bottom:28px}
+    .swimmer-section{background:var(--navy);padding:80px 40px;text-align:center}
+    .swimmer-section .section-label{color:var(--gold)}
+    .swimmer-section .section-title{color:var(--white)}
+    .swimmer-medals{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:28px;margin-top:40px;max-width:900px;margin-left:auto;margin-right:auto}
+    .medal-card{background:rgba(255,255,255,0.08);border:1px solid rgba(201,168,76,0.4);border-radius:4px;padding:28px 20px;text-align:center}
+    .medal-number{font-family:'Playfair Display',serif;font-size:2.8rem;color:var(--gold);font-weight:700;margin-bottom:8px}
+    .medal-label{font-size:0.85rem;letter-spacing:1px;text-transform:uppercase;color:rgba(255,255,255,0.75);line-height:1.5}
+    .swimmer-photo-section{background:var(--cream);padding:80px 40px}
+    .swimmer-photo-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;max-width:900px;margin:0 auto}
+    .swimmer-photo-grid img{width:100%;border-radius:4px;border:3px solid var(--gold);box-shadow:0 12px 40px rgba(0,0,0,0.12)}
+    .swimmer-quote{font-family:'Playfair Display',serif;font-size:1.3rem;font-style:italic;color:var(--navy);line-height:1.7;border-left:4px solid var(--gold);padding-left:24px}
+    .btn{display:inline-block;padding:14px 32px;border-radius:2px;font-size:0.8rem;letter-spacing:2px;text-transform:uppercase;font-weight:700;text-decoration:none;transition:all .25s}
+    .btn-gold{background:var(--gold);color:var(--navy)}
+    .btn-gold:hover{background:#b8922e}
+    footer{background:#0f1c33;padding:40px;text-align:center;color:rgba(255,255,255,0.5);font-size:0.85rem;line-height:1.8}
+    footer a{color:var(--gold);text-decoration:none}
+    .footer-nav{display:flex;gap:24px;justify-content:center;margin-bottom:16px;flex-wrap:wrap}
+    .footer-nav a{color:rgba(255,255,255,0.6);font-size:0.8rem;letter-spacing:1px;text-transform:uppercase;text-decoration:none}
+    .footer-nav a:hover{color:var(--gold)}
+    @media(max-width:768px){nav{padding:0 20px}.nav-links{gap:16px}section{padding:60px 24px}.about-intro{grid-template-columns:1fr}.swimmer-photo-grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+<nav>
+  <a class="nav-logo" href="index.html">Stella Preissler</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="books.html">Books</a></li>
+    <li><a href="reviews.html">Reviews</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+<div class="page-hero">
+  <p class="page-hero-label">The Woman Behind the Stories</p>
+  <h1 class="page-hero-title">About Stella Preissler</h1>
+  <div class="gold-line"></div>
+</div>
+
+<section>
+  <div class="section-inner">
+    <div class="about-intro">
+      <img class="about-img" src="images/stella_portrait.jpg" alt="Stella Preissler, author"/>
+      <div class="about-text">
+        <p class="section-label">Her Story</p>
+        <h2 class="section-title">A Mermaid's Soul, A Storyteller's Heart</h2>
+        <div class="gold-line-left"></div>
+        <p>Stella Preissler is a girl with a mermaid's soul. At the age of 9, competitive swimming became her passion. She qualified and competed at AAU Nationals during her teen years, placing in the top 10 nationally.</p>
+        <p>As an adult she coached age-group swimmers for over a decade, and at US Masters Nationals she earned 5 gold medals and recognition as an All-American Masters Swimmer. She was part of approximately 6 national record-setting relays and contributed to a world record-setting relay.</p>
+        <p>If she is not in the pool or at Lake Chelan, you can find her writing novels that carry readers to another time and stay with them long after the last page.</p>
+        <p>Her love of history and storytelling is vividly alive in Loving Virginia, a tribute to her late mother's extraordinary life during the Great Depression years and World War II.</p>
+        <p style="font-family:'Playfair Display',serif;font-style:italic;font-size:1.05rem;color:var(--navy);border-left:4px solid var(--gold);padding-left:18px;margin-top:24px;">"If Loving Virginia stayed with you and touched your heart, I would love for you to follow me here, so you never miss what comes next."</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="swimmer-section">
+  <p class="section-label">Life in the Water</p>
+  <h2 class="section-title" style="font-family:'Playfair Display',serif;font-size:clamp(1.6rem,3vw,2.2rem);margin-bottom:14px;">A Champion in the Pool and on the Page</h2>
+  <div class="gold-line" style="margin-bottom:20px"></div>
+  <p style="color:rgba(255,255,255,0.8);font-size:1rem;max-width:680px;margin:0 auto;line-height:1.8;">Stella's life in the water spans over six decades. What began at age nine as a passion became a lifelong calling that has taken her to national and world stages.</p>
+  <div class="swimmer-medals">
+    <div class="medal-card"><div class="medal-number">5</div><div class="medal-label">Gold Medals at US Masters Nationals</div></div>
+    <div class="medal-card"><div class="medal-number">6</div><div class="medal-label">National Record Setting Relay Teams</div></div>
+    <div class="medal-card"><div class="medal-number">1</div><div class="medal-label">World Record Setting Relay</div></div>
+    <div class="medal-card"><div class="medal-number">68+</div><div class="medal-label">Years of Competitive Swimming</div></div>
+  </div>
+</div>
+
+<div class="swimmer-photo-section">
+  <div class="swimmer-photo-grid">
+    <img src="images/stella_medals.png" alt="Stella Preissler at US Masters Swimming Nationals with gold medals"/>
+    <div>
+      <p class="section-label">The Connection</p>
+      <h2 class="section-title">The Same Endurance That Built a Champion Built These Stories</h2>
+      <div class="gold-line-left"></div>
+      <p class="swimmer-quote">"The discipline it takes to train decade after decade, to keep showing up, to keep competing — that is the same discipline it takes to write a novel that is truly worth reading."</p>
+      <p style="font-size:0.85rem;color:var(--grey);margin-top:16px;margin-bottom:28px;">Stella brings the same commitment to her writing that has defined her life in the water. Her novels are not quick stories. They are carefully researched, deeply felt, and written with the patience of someone who understands that great things take time.</p>
+      <a class="btn btn-gold" href="books.html">Discover Her Books</a>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <nav class="footer-nav">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="books.html">Books</a>
+    <a href="reviews.html">Reviews</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <p>&copy; 2026 Stella Preissler. All rights reserved.<br/><a href="mailto:stellamariepreissler@gmail.com">stellamariepreissler@gmail.com</a></p>
+</footer>
+</body>
+</html>

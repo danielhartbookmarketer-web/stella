@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Reviews | Stella Preissler</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet"/>
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    :root{--navy:#1B2A4A;--gold:#C9A84C;--cream:#FAF7F2;--light-gold:#F5EDD6;--grey:#6B7280;--white:#ffffff}
+    body{font-family:'Lato',sans-serif;color:var(--navy);background:var(--white)}
+    nav{position:fixed;top:0;width:100%;z-index:100;background:rgba(27,42,74,0.97);backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:space-between;padding:0 40px;height:64px}
+    .nav-logo{font-family:'Playfair Display',serif;color:var(--gold);font-size:1.25rem;letter-spacing:1px;text-decoration:none}
+    .nav-links{display:flex;gap:32px;list-style:none}
+    .nav-links a{color:var(--white);text-decoration:none;font-size:0.85rem;letter-spacing:1.5px;text-transform:uppercase;font-weight:700;transition:color .2s}
+    .nav-links a:hover{color:var(--gold)}
+    .page-hero{background:var(--navy);padding:120px 40px 60px;text-align:center}
+    .page-hero-label{font-size:0.72rem;letter-spacing:3px;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:12px}
+    .page-hero-title{font-family:'Playfair Display',serif;font-size:clamp(2rem,4vw,3rem);color:var(--white);margin-bottom:16px}
+    .gold-line{width:50px;height:2px;background:var(--gold);margin:0 auto}
+    section{padding:80px 40px}
+    .section-inner{max-width:1000px;margin:0 auto}
+    .featured-review{background:var(--navy);padding:60px;text-align:center;margin-bottom:60px;border-radius:4px}
+    .featured-review p{font-family:'Playfair Display',serif;font-style:italic;font-size:clamp(1.1rem,2.5vw,1.5rem);color:var(--white);line-height:1.75;margin-bottom:20px}
+    .featured-review cite{font-family:'Lato',sans-serif;font-style:normal;font-size:0.82rem;letter-spacing:1.5px;text-transform:uppercase;color:var(--gold)}
+    .reviews-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px}
+    .review-card{background:var(--cream);border-left:4px solid var(--gold);padding:28px;border-radius:2px}
+    .review-book-tag{font-size:0.72rem;letter-spacing:2px;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:10px}
+    .review-card p{font-family:'Playfair Display',serif;font-style:italic;font-size:0.98rem;color:var(--navy);line-height:1.75;margin-bottom:14px}
+    .review-card cite{font-family:'Lato',sans-serif;font-style:normal;font-size:0.78rem;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--grey)}
+    .section-label{font-size:0.72rem;letter-spacing:3px;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:10px}
+    .section-title{font-family:'Playfair Display',serif;font-size:clamp(1.6rem,3vw,2.2rem);color:var(--navy);margin-bottom:14px}
+    .gold-line-left{width:50px;height:2px;background:var(--gold);margin-bottom:28px}
+    .btn{display:inline-block;padding:14px 32px;border-radius:2px;font-size:0.8rem;letter-spacing:2px;text-transform:uppercase;font-weight:700;text-decoration:none;transition:all .25s}
+    .btn-gold{background:var(--gold);color:var(--navy)}
+    .btn-gold:hover{background:#b8922e}
+    .cta-section{background:var(--light-gold);padding:80px 40px;text-align:center}
+    footer{background:#0f1c33;padding:40px;text-align:center;color:rgba(255,255,255,0.5);font-size:0.85rem;line-height:1.8}
+    footer a{color:var(--gold);text-decoration:none}
+    .footer-nav{display:flex;gap:24px;justify-content:center;margin-bottom:16px;flex-wrap:wrap}
+    .footer-nav a{color:rgba(255,255,255,0.6);font-size:0.8rem;letter-spacing:1px;text-transform:uppercase;text-decoration:none}
+    .footer-nav a:hover{color:var(--gold)}
+    @media(max-width:768px){nav{padding:0 20px}.nav-links{gap:16px}section{padding:60px 24px}.featured-review{padding:36px 24px}}
+  </style>
+</head>
+<body>
+<nav>
+  <a class="nav-logo" href="index.html">Stella Preissler</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="books.html">Books</a></li>
+    <li><a href="reviews.html">Reviews</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+<div class="page-hero">
+  <p class="page-hero-label">What Readers Are Saying</p>
+  <h1 class="page-hero-title">Stories That Stay</h1>
+  <div class="gold-line"></div>
+</div>
+
+<section>
+  <div class="section-inner">
+    <div class="featured-review">
+      <p>"A Piece of History. Loving Virginia is a warm-hearted, romantic tale set against the backdrop of World War II."</p>
+      <cite>Marjorie Reynolds, author of The Starlight Drive-In</cite>
+    </div>
+
+    <p class="section-label">Reader Reviews</p>
+    <h2 class="section-title">From the Hearts of Real Readers</h2>
+    <div class="gold-line-left"></div>
+
+    <div class="reviews-grid">
+      <div class="review-card">
+        <p class="review-book-tag">Loving Virginia</p>
+        <p>"This is a true Gem! A young girl's journey through life as she encounters love on the eve of WWII. I was sorry when I came to the last page."</p>
+        <cite>Amazon Verified Reader</cite>
+      </div>
+      <div class="review-card">
+        <p class="review-book-tag">Loving Virginia</p>
+        <p>"Transported to a different time. This story has everything: sizzling romance, deep emotion, a wonderful sense of place and time. A page turner — and then at the end, a wonderful surprise that felt just right."</p>
+        <cite>Amazon Verified Reader</cite>
+      </div>
+      <div class="review-card">
+        <p class="review-book-tag">Loving Virginia</p>
+        <p>"When I finished the book, I gave it to my 98-year-old mother to read. She absolutely LOVED it — it was like the story of her own life. I highly recommend this book, especially to those who lived the era."</p>
+        <cite>Amazon Verified Reader</cite>
+      </div>
+      <div class="review-card">
+        <p class="review-book-tag">Loving Virginia</p>
+        <p>"A beautiful tribute to her parents who gave so much. This historical novel reminds us all of how united our country was during difficult times."</p>
+        <cite>Amazon Verified Reader</cite>
+      </div>
+      <div class="review-card">
+        <p class="review-book-tag">Loving Virginia</p>
+        <p>"As a fan of historical fiction, this affecting tale was a sumptuous treat. She gives the ending to her book that no one will see coming."</p>
+        <cite>Amazon Verified Reader — first-time Stella Preissler reader</cite>
+      </div>
+      <div class="review-card">
+        <p class="review-book-tag">Loving Virginia</p>
+        <p>"I loved the history and patriotism for our country that was brought back to life in this book. Don't hesitate to add Loving Virginia to your Must-Read list."</p>
+        <cite>Amazon Verified Reader</cite>
+      </div>
+      <div class="review-card">
+        <p class="review-book-tag">Sweet Hawaii</p>
+        <p>"An engaging story! I wanted to keep reading — I finished it in only two days even though I was really busy. I can't wait for Stella's next book."</p>
+        <cite>Amazon Verified Reader</cite>
+      </div>
+      <div class="review-card">
+        <p class="review-book-tag">Sweet Hawaii</p>
+        <p>"For those of us who were in our twenties during the Vietnam era, this will evoke bittersweet memories. The ending will no doubt leave you wanting to order the sequel."</p>
+        <cite>Amazon Verified Reader</cite>
+      </div>
+      <div class="review-card">
+        <p class="review-book-tag">Loving Virginia</p>
+        <p>"This story really stuck with me! A page turner — I did not want the book to end and missed the characters when the book was finished."</p>
+        <cite>Amazon Verified Reader</cite>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="cta-section">
+  <p class="section-label">Leave Your Thoughts</p>
+  <h2 class="section-title" style="font-family:'Playfair Display',serif;font-size:clamp(1.6rem,3vw,2.2rem);color:var(--navy);margin-bottom:14px;">Did One of Stella's Books Stay With You?</h2>
+  <div class="gold-line" style="margin-bottom:20px"></div>
+  <p style="font-size:1rem;color:#374151;max-width:560px;margin:0 auto 32px;line-height:1.8;">A short review on Amazon or Goodreads makes an enormous difference to whether new readers feel confident enough to pick up the book. If a story moved you, please share it.</p>
+  <a class="btn btn-gold" href="books.html">Find the Books on Amazon</a>
+</div>
+
+<footer>
+  <nav class="footer-nav">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="books.html">Books</a>
+    <a href="reviews.html">Reviews</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <p>&copy; 2026 Stella Preissler. All rights reserved.<br/><a href="mailto:stellamariepreissler@gmail.com">stellamariepreissler@gmail.com</a></p>
+</footer>
+</body>
+</html>

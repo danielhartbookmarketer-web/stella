@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Stella Preissler | Author</title>
+  <meta name="description" content="Stella Preissler is an award-winning Masters swimmer and author of historical romance novels including Loving Virginia, Sweet Hawaii, and Loving Caroline."/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet"/>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --navy:  #1B2A4A;
+      --gold:  #C9A84C;
+      --cream: #FAF7F2;
+      --light-gold: #F5EDD6;
+      --grey:  #6B7280;
+      --white: #ffffff;
+    }
+
+    body { font-family: 'Lato', sans-serif; color: var(--navy); background: var(--white); }
+
+    /* ── NAV ── */
+    nav {
+      position: fixed; top: 0; width: 100%; z-index: 100;
+      background: rgba(27,42,74,0.97); backdrop-filter: blur(6px);
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0 40px; height: 64px;
+    }
+    .nav-logo {
+      font-family: 'Playfair Display', serif;
+      color: var(--gold); font-size: 1.25rem; letter-spacing: 1px;
+      text-decoration: none;
+    }
+    .nav-links { display: flex; gap: 32px; list-style: none; }
+    .nav-links a {
+      color: var(--white); text-decoration: none; font-size: 0.85rem;
+      letter-spacing: 1.5px; text-transform: uppercase; font-weight: 700;
+      transition: color .2s;
+    }
+    .nav-links a:hover { color: var(--gold); }
+
+    /* ── HERO ── */
+    .hero {
+      min-height: 100vh;
+      background: linear-gradient(135deg, var(--navy) 0%, #2d4a7a 100%);
+      display: flex; align-items: center; justify-content: center;
+      padding: 80px 40px 60px;
+      position: relative; overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: url('images/stella_medals.png') center/cover no-repeat;
+      opacity: 0.18;
+    }
+    .hero-inner {
+      position: relative; z-index: 2;
+      display: flex; align-items: center; gap: 60px;
+      max-width: 1100px; width: 100%;
+    }
+    .hero-photo {
+      width: 340px; min-width: 280px; border-radius: 4px;
+      border: 4px solid var(--gold);
+      box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+      object-fit: cover;
+    }
+    .hero-text { flex: 1; }
+    .hero-eyebrow {
+      font-size: 0.75rem; letter-spacing: 3px; text-transform: uppercase;
+      color: var(--gold); font-weight: 700; margin-bottom: 16px;
+    }
+    .hero-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2.4rem, 5vw, 3.8rem);
+      color: var(--white); line-height: 1.1; margin-bottom: 20px;
+    }
+    .hero-title span { color: var(--gold); font-style: italic; }
+    .hero-divider {
+      width: 60px; height: 2px; background: var(--gold); margin-bottom: 22px;
+    }
+    .hero-tagline {
+      font-size: 1.1rem; color: rgba(255,255,255,0.85);
+      line-height: 1.75; margin-bottom: 36px; font-weight: 300;
+    }
+    .hero-buttons { display: flex; gap: 16px; flex-wrap: wrap; }
+    .btn {
+      display: inline-block; padding: 14px 32px; border-radius: 2px;
+      font-size: 0.8rem; letter-spacing: 2px; text-transform: uppercase;
+      font-weight: 700; text-decoration: none; transition: all .25s;
+    }
+    .btn-gold { background: var(--gold); color: var(--navy); }
+    .btn-gold:hover { background: #b8922e; }
+    .btn-outline {
+      border: 2px solid var(--gold); color: var(--gold); background: transparent;
+    }
+    .btn-outline:hover { background: var(--gold); color: var(--navy); }
+
+    /* ── QUOTE STRIP ── */
+    .quote-strip {
+      background: var(--gold); padding: 28px 40px; text-align: center;
+    }
+    .quote-strip p {
+      font-family: 'Playfair Display', serif; font-style: italic;
+      font-size: clamp(1rem, 2.5vw, 1.3rem); color: var(--navy);
+      max-width: 800px; margin: 0 auto;
+    }
+    .quote-strip cite {
+      display: block; margin-top: 8px;
+      font-family: 'Lato', sans-serif; font-style: normal;
+      font-size: 0.8rem; font-weight: 700; letter-spacing: 1px;
+      text-transform: uppercase; color: var(--navy); opacity: .7;
+    }
+
+    /* ── SECTION SHARED ── */
+    section { padding: 90px 40px; }
+    .section-inner { max-width: 1100px; margin: 0 auto; }
+    .section-label {
+      font-size: 0.72rem; letter-spacing: 3px; text-transform: uppercase;
+      color: var(--gold); font-weight: 700; margin-bottom: 10px;
+    }
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+      color: var(--navy); margin-bottom: 14px;
+    }
+    .gold-line {
+      width: 50px; height: 2px; background: var(--gold); margin-bottom: 30px;
+    }
+
+    /* ── ABOUT PREVIEW ── */
+    .about-section { background: var(--cream); }
+    .about-grid {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 60px;
+      align-items: center;
+    }
+    .about-img {
+      width: 100%; border-radius: 4px;
+      border: 3px solid var(--gold);
+      box-shadow: 0 12px 40px rgba(0,0,0,0.12);
+      object-fit: cover; max-height: 480px;
+    }
+    .about-text p {
+      font-size: 1.05rem; line-height: 1.85; color: #374151;
+      margin-bottom: 18px;
+    }
+
+    /* ── BOOKS PREVIEW ── */
+    .books-section { background: var(--white); }
+    .books-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 32px; margin-top: 10px;
+    }
+    .book-card {
+      text-align: center; transition: transform .25s;
+    }
+    .book-card:hover { transform: translateY(-6px); }
+    .book-card img {
+      width: 100%; max-width: 200px; border-radius: 4px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+      margin-bottom: 16px;
+    }
+    .book-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.1rem; color: var(--navy); margin-bottom: 10px;
+    }
+    .btn-sm {
+      display: inline-block; padding: 9px 22px;
+      background: var(--navy); color: var(--white);
+      font-size: 0.75rem; letter-spacing: 1.5px; text-transform: uppercase;
+      font-weight: 700; text-decoration: none; border-radius: 2px;
+      transition: background .2s;
+    }
+    .btn-sm:hover { background: var(--gold); color: var(--navy); }
+
+    /* ── REVIEWS PREVIEW ── */
+    .reviews-section { background: var(--light-gold); }
+    .reviews-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 28px; margin-top: 10px;
+    }
+    .review-card {
+      background: var(--white); border-left: 4px solid var(--gold);
+      padding: 28px; border-radius: 2px;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+    }
+    .review-card p {
+      font-family: 'Playfair Display', serif; font-style: italic;
+      font-size: 1rem; line-height: 1.75; color: var(--navy);
+      margin-bottom: 14px;
+    }
+    .review-card cite {
+      font-family: 'Lato', sans-serif; font-style: normal;
+      font-size: 0.78rem; font-weight: 700; letter-spacing: 1px;
+      text-transform: uppercase; color: var(--grey);
+    }
+
+    /* ── SUBSCRIBE ── */
+    .subscribe-section { background: var(--navy); text-align: center; }
+    .subscribe-section .section-title { color: var(--white); }
+    .subscribe-section .section-label { color: var(--gold); }
+    .subscribe-section p {
+      color: rgba(255,255,255,0.8); font-size: 1rem;
+      line-height: 1.75; max-width: 560px; margin: 0 auto 32px;
+    }
+    .subscribe-form {
+      display: flex; gap: 12px; justify-content: center; flex-wrap: wrap;
+      max-width: 500px; margin: 0 auto;
+    }
+    .subscribe-form input[type="email"] {
+      flex: 1; min-width: 220px; padding: 14px 20px;
+      border: 2px solid var(--gold); background: transparent;
+      color: var(--white); font-size: 0.95rem; border-radius: 2px;
+      outline: none;
+    }
+    .subscribe-form input[type="email"]::placeholder { color: rgba(255,255,255,0.5); }
+    .subscribe-form button {
+      padding: 14px 28px; background: var(--gold); color: var(--navy);
+      font-size: 0.8rem; letter-spacing: 2px; text-transform: uppercase;
+      font-weight: 700; border: none; border-radius: 2px; cursor: pointer;
+      transition: background .2s;
+    }
+    .subscribe-form button:hover { background: #b8922e; }
+
+    /* ── FOOTER ── */
+    footer {
+      background: #0f1c33; padding: 40px;
+      text-align: center; color: rgba(255,255,255,0.5);
+      font-size: 0.85rem; line-height: 1.8;
+    }
+    footer a { color: var(--gold); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+    .footer-nav { display: flex; gap: 24px; justify-content: center; margin-bottom: 16px; flex-wrap: wrap; }
+    .footer-nav a {
+      color: rgba(255,255,255,0.6); font-size: 0.8rem;
+      letter-spacing: 1px; text-transform: uppercase; text-decoration: none;
+    }
+    .footer-nav a:hover { color: var(--gold); }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 768px) {
+      nav { padding: 0 20px; }
+      .nav-links { gap: 16px; }
+      .hero { padding: 100px 24px 60px; }
+      .hero-inner { flex-direction: column; text-align: center; }
+      .hero-photo { width: 240px; }
+      .hero-divider { margin: 0 auto 22px; }
+      .hero-buttons { justify-content: center; }
+      section { padding: 60px 24px; }
+      .about-grid { grid-template-columns: 1fr; }
+      .about-img { max-height: 320px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a class="nav-logo" href="index.html">Stella Preissler</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="books.html">Books</a></li>
+    <li><a href="reviews.html">Reviews</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <img class="hero-photo" src="images/stella_medals.png" alt="Stella Preissler at US Masters Swimming Nationals"/>
+    <div class="hero-text">
+      <p class="hero-eyebrow">Author &amp; All-American Masters Swimmer</p>
+      <h1 class="hero-title">
+        Stella Preissler<br/>
+        <span>Stories That Stay With You</span>
+      </h1>
+      <div class="hero-divider"></div>
+      <p class="hero-tagline">
+        A girl with a mermaid's soul. A storyteller with a mother's heart.<br/>
+        Historical romance novels that carry you to another time and stay with you long after the last page.
+      </p>
+      <div class="hero-buttons">
+        <a class="btn btn-gold" href="books.html">Explore the Books</a>
+        <a class="btn btn-outline" href="about.html">Meet Stella</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- QUOTE STRIP -->
+<div class="quote-strip">
+  <p>
+    "A page turner. I did not want the book to end and missed the characters when the book was finished."
+    <cite>Amazon Verified Reader</cite>
+  </p>
+</div>
+
+<!-- ABOUT PREVIEW -->
+<section class="about-section">
+  <div class="section-inner">
+    <div class="about-grid">
+      <img class="about-img" src="images/stella_portrait.jpg" alt="Stella Preissler, author"/>
+      <div>
+        <p class="section-label">About Stella</p>
+        <h2 class="section-title">A Mermaid's Soul, A Storyteller's Heart</h2>
+        <div class="gold-line"></div>
+        <p>
+          Stella Preissler is a girl with a mermaid's soul. At the age of 9, competitive swimming became her passion. She qualified and competed at AAU Nationals during her teen years, placing in the top 10 nationally.
+        </p>
+        <p>
+          As an adult she coached age-group swimmers for over a decade, and at US Masters Nationals she earned 5 gold medals and recognition as an All-American Masters Swimmer. She was part of approximately 6 national record-setting relays and contributed to a world record-setting relay.
+        </p>
+        <p>
+          If she is not in the pool or at Lake Chelan, you can find her writing novels steeped in history, love, and the enduring strength of women.
+        </p>
+        <a class="btn btn-gold" href="about.html" style="margin-top:10px;">Read Stella's Full Story</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKS PREVIEW -->
+<section class="books-section">
+  <div class="section-inner">
+    <p class="section-label">The Books</p>
+    <h2 class="section-title">Stories of Love, Loss, and Endurance</h2>
+    <div class="gold-line"></div>
+    <div class="books-grid">
+      <div class="book-card">
+        <img src="images/loving_virginia.jpg" alt="Loving Virginia by Stella Preissler"/>
+        <h3 class="book-title">Loving Virginia</h3>
+        <a class="btn-sm" href="https://a.co/d/0f6uBld8" target="_blank">Read on Amazon</a>
+      </div>
+      <div class="book-card">
+        <img src="images/loving_caroline.jpg" alt="Loving Caroline by Stella Preissler"/>
+        <h3 class="book-title">Loving Caroline</h3>
+        <a class="btn-sm" href="https://a.co/d/05QvBbBZ" target="_blank">Read on Amazon</a>
+      </div>
+      <div class="book-card">
+        <img src="images/sweet_hawaii.webp" alt="Sweet Hawaii by Stella Preissler"/>
+        <h3 class="book-title">Sweet Hawaii</h3>
+        <a class="btn-sm" href="https://a.co/d/08rsY3Ph" target="_blank">Read on Amazon</a>
+      </div>
+      <div class="book-card">
+        <img src="images/sweet_hawaii2.webp" alt="Sweet Hawaii 2 by Stella Preissler"/>
+        <h3 class="book-title">Sweet Hawaii 2</h3>
+        <a class="btn-sm" href="https://a.co/d/0cnmWgKx" target="_blank">Read on Amazon</a>
+      </div>
+    </div>
+    <div style="text-align:center; margin-top:40px;">
+      <a class="btn btn-gold" href="books.html">View All Books</a>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS PREVIEW -->
+<section class="reviews-section">
+  <div class="section-inner">
+    <p class="section-label">What Readers Say</p>
+    <h2 class="section-title">Stories That Stay</h2>
+    <div class="gold-line"></div>
+    <div class="reviews-grid">
+      <div class="review-card">
+        <p>"This is a true Gem! I was sorry when I came to the last page."</p>
+        <cite>Amazon Verified Reader</cite>
+      </div>
+      <div class="review-card">
+        <p>"When I finished the book, I gave it to my 98-year-old mother to read. She absolutely LOVED it. It was like the story of her own life."</p>
+        <cite>Amazon Verified Reader</cite>
+      </div>
+      <div class="review-card">
+        <p>"A Piece of History. Loving Virginia is a warm-hearted, romantic tale set against the backdrop of World War II."</p>
+        <cite>Marjorie Reynolds, author of The Starlight Drive-In</cite>
+      </div>
+    </div>
+    <div style="text-align:center; margin-top:40px;">
+      <a class="btn btn-gold" href="reviews.html">Read More Reviews</a>
+    </div>
+  </div>
+</section>
+
+<!-- SUBSCRIBE -->
+<section class="subscribe-section">
+  <div class="section-inner">
+    <p class="section-label">Stay Connected</p>
+    <h2 class="section-title">Never Miss What Comes Next</h2>
+    <div class="gold-line" style="margin:0 auto 24px;"></div>
+    <p>
+      If Loving Virginia stayed with you and touched your heart, I would love for you to follow me here so you never miss what comes next.
+    </p>
+    <form class="subscribe-form" action="https://formsubmit.co/stellamariepreissler@gmail.com" method="POST">
+      <input type="hidden" name="_subject" value="New Subscriber from stellapreissler.com"/>
+      <input type="hidden" name="_captcha" value="false"/>
+      <input type="email" name="email" placeholder="Your email address" required/>
+      <button type="submit">Subscribe</button>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <nav class="footer-nav">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="books.html">Books</a>
+    <a href="reviews.html">Reviews</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <p>
+    &copy; 2026 Stella Preissler. All rights reserved.<br/>
+    <a href="mailto:stellamariepreissler@gmail.com">stellamariepreissler@gmail.com</a>
+  </p>
+</footer>
+
+</body>
+</html>
